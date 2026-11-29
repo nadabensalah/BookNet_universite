@@ -1,0 +1,12 @@
+{
+  "bibliotheque": "Bibliotheque Universitaire",
+  "livres": [
+    {"id": "L001", "titre": "Le Petit Prince", "auteur": "Antoine de Saint-Exupéry", "categorie": "Littérature", "quantite_totale": 1, "quantite_disponible": 1},
+    {"id": "L002", "titre": "L'Étranger", "auteur": "Albert Camus", "categorie": "Littérature", "quantite_totale": 3, "quantite_disponible": 3},
+    {"id": "L003", "titre": "Les Misérables", "auteur": "Victor Hugo", "categorie": "Littérature", "quantite_totale": 2, "quantite_disponible": 2},
+    {"id": "L004", "titre": "La Boîte à merveilles", "auteur": "Ahmed Sefrioui", "categorie": "Littérature", "quantite_totale": 1, "quantite_disponible": 1},
+    {"id": "L005", "titre": "1984", "auteur": "George Orwell", "categorie": "Littérature", "quantite_totale": 2, "quantite_disponible": 2},
+    {"id": "L006", "titre": "Systèmes d'exploitation", "auteur": "Andrew Tanenbaum", "categorie": "Informatique", "quantite_totale": 2, "quantite_disponible": 2},
+    {"id": "L007", "titre": "Réseaux informatiques", "auteur": "Andrew Tanenbaum", "categorie": "Informatique", "quantite_totale": 2, "quantite_disponible": 2}
+  ]
+}
